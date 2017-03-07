@@ -2,7 +2,7 @@
 
 ![D2Head](http://i.imgur.com/Vm1UNjT.png)
 
-You will need specific *.PAK-files copied into your [Content directory for d2](https://github.com/OpenRA/OpenRA/wiki/Game-Content#manual-installation) (where `$MOD` is `d2`) namely : 
+You will need specific *.PAK-files copied into your Content directory for d2 namely : 
 
   * DUNE.PAK
   * VOC.PAK
