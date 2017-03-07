@@ -1,4 +1,4 @@
-**Dune2** 
+**Dune2-Home** 
 * [[Manual]]
  - [[Terrain]]
 * [[Installation]]
