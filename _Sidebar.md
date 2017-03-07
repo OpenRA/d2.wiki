@@ -1,5 +1,4 @@
 **Dune2** 
-* **[[Manual]]**
+* [[Manual]]
 * [[Installation]] 
- - [[Game Content]]
 * [[Changelog]]
