@@ -1,5 +1,5 @@
 **Dune2** 
 * [[Manual]]
-- *[[Terrain]]
+ - [[Terrain]]
 * [[Installation]]
 * [[Changelog]]
