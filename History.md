@@ -29,15 +29,14 @@ http://bugs.open-ra.org/3274
 New pull request #4193 by pchote: Add a Pak parser for Dune II archives.
 http://bugs.open-ra.org/4193
 ```
+2015-04-06
+Dune 2: THE BATTLE FOR ARRAKIS mod - http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=289573
+![dune1](http://www.sleipnirstuff.com/forum/files/screen_shot_2015_09_07_at_185813_211.png)
 
 2015-09-11	[14:30:14]
 ```
 <evgeniysergeev> hello. I just create pull request for dune2 but closed it because of code style violations
 ```
-
-2015-04-06
-Dune 2: THE BATTLE FOR ARRAKIS mod - http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=289573
-![dune1](http://www.sleipnirstuff.com/forum/files/screen_shot_2015_09_07_at_185813_211.png)
 
 2016-07-24
 Dune II - http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=297308
