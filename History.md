@@ -38,6 +38,8 @@ Dune 2: THE BATTLE FOR ARRAKIS mod - http://www.sleipnirstuff.com/forum/viewtopi
 <evgeniysergeev> hello. I just create pull request for dune2 but closed it because of code style violations
 ```
 
+2016-07-30 - evgeniysergeev committed Initial D2 commit 
+
 2016-07-24
 Dune II - http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=297308
 ![dune2](http://i.imgur.com/GooitWC.png)
