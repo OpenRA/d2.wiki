@@ -21,16 +21,16 @@
 2013-04-28 - JOo worked on Dune2 - UI
 ![dune1](http://i.imgur.com/bHnINJa.png)
 
-2012-05-12	[19:20:13]
+2013-05-12	[19:20:13]
 ```
 New issue #3274 by xanax: Dune2 mod
-http://bugs.open-ra.org/3274
+https://github.com/OpenRA/OpenRA/issues/3274
 ```
 
 2013-12-01	[01:58:32]
 ```
 New pull request #4193 by pchote: Add a Pak parser for Dune II archives.
-http://bugs.open-ra.org/4193
+https://github.com/OpenRA/OpenRA/pull/4193
 ```
 2015-04-06
 Dune 2: THE BATTLE FOR ARRAKIS mod - http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=289573
