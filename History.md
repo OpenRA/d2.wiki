@@ -19,14 +19,24 @@
 <xanax`> dune 2 makes me remember so many good moments in my early life
 ```
 2012-05-12	[19:20:13]	
-```
-New issue #3274 by xanax: Dune2 mod | http://bugs.open-ra.org/3274 
-```
+New issue #3274 by xanax: Dune2 mod | http://bugs.open-ra.org/3274
+http://bugs.open-ra.org/3274  
+
 2013-12-01	[01:58:32]
-```
-New pull request #4193 by pchote: Add a Pak parser for Dune II archives. | http://bugs.open-ra.org/4193 
-```
+New pull request #4193 by pchote: Add a Pak parser for Dune II archives.
+http://bugs.open-ra.org/4193
+
 2015-09-11	[14:30:14]
 ```
 <evgeniysergeev> hello. I just create pull request for dune2 but closed it because of code style violations
 ```
+
+2015-04-06
+Dune 2: THE BATTLE FOR ARRAKIS mod
+http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=289573
+![dune1](http://www.sleipnirstuff.com/forum/files/screen_shot_2015_09_07_at_185813_211.png)
+
+2016-07-24
+Dune II
+![dune2](http://i.imgur.com/GooitWC.png)
+http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=297308
