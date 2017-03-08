@@ -4,3 +4,4 @@
 * [[Installation]]
 * [[Changelog]]
 * [[Things to know]]
+* [[History]]
