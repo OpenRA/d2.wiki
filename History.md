@@ -21,8 +21,9 @@
 2012-05-12	[19:20:13]
 ```
 New issue #3274 by xanax: Dune2 mod
-http://bugs.open-ra.org/3274  
 ```
+http://bugs.open-ra.org/3274  
+
 
 2013-12-01	[01:58:32]
 ```
