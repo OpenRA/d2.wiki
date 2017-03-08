@@ -18,7 +18,7 @@
 ```
 <xanax`> dune 2 makes me remember so many good moments in my early life
 ```
-2013-04-28 - JOo worked on Dune2 - UI
+2013-04-28 joo worked on UI
 ![dune1](http://i.imgur.com/bHnINJa.png)
 
 2013-05-12	[19:20:13]
