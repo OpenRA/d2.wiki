@@ -3,3 +3,4 @@
  - [[Terrain]]
 * [[Installation]]
 * [[Changelog]]
+* [[Things to know]]
