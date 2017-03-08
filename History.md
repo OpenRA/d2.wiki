@@ -18,6 +18,9 @@
 ```
 <xanax`> dune 2 makes me remember so many good moments in my early life
 ```
+2013-04-28 - JOo worked on Dune2 - UI
+![dune1](http://i.imgur.com/bHnINJa.png)
+
 2012-05-12	[19:20:13]
 ```
 New issue #3274 by xanax: Dune2 mod
@@ -31,7 +34,7 @@ http://bugs.open-ra.org/4193
 ```
 2015-04-06
 Dune 2: THE BATTLE FOR ARRAKIS mod - http://www.sleipnirstuff.com/forum/viewtopic.php?f=83&p=289573
-![dune1](http://www.sleipnirstuff.com/forum/files/screen_shot_2015_09_07_at_185813_211.png)
+![dune2](http://www.sleipnirstuff.com/forum/files/screen_shot_2015_09_07_at_185813_211.png)
 
 2015-09-11	[14:30:14]
 ```
@@ -42,4 +45,4 @@ Dune 2: THE BATTLE FOR ARRAKIS mod - http://www.sleipnirstuff.com/forum/viewtopi
 
 2016-07-24
 Dune II - http://www.sleipnirstuff.com/forum/viewtopic.php?f=82&p=297308
-![dune2](http://i.imgur.com/GooitWC.png)
+![dune3](http://i.imgur.com/GooitWC.png)
