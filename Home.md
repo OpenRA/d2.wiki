@@ -16,4 +16,4 @@ And you can download Dune2 (including the PAK-files) from:
 
   * [Abandonia](http://www.abandonia.com/en/games/36/Dune+II+-+The+Building+of+a+Dynasty.html)
 
-
+./launch-game.sh Game.Mod=d2
