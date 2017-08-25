@@ -1,6 +1,6 @@
 **Dune2-Home** 
 * [[Manual]]
- - [[Terrain]]
+* [[Terrain]]
 * [[Installation]]
 * [[Changelog]]
 * [[Things to know]]
