@@ -1,4 +1,4 @@
-**Dune2-Home** 
+**d2 mod** 
 * [[Manual]]
 * [[Terrain]]
 * [[Installation]]
