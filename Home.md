@@ -1,4 +1,4 @@
-# Welcome to the _OpenD2_ project!
+# Welcome to the _d2 mod_ project!
 
 ![D2Head](http://i.imgur.com/Vm1UNjT.png)
 
