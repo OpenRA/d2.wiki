@@ -38,7 +38,7 @@ Currently `d2 mod` uses some data from `d2k mod`. You will need to launch OpenRA
 You can use `launch-d2k.cmd` (Windows) or `launch-d2k.sh` (Linux / macOS) to do this.
 Launch, download data and exit. 
 
-Now you can run `d2 mod` using`launch-game.cmd` (Windows) or `launch-game.sh` (Linux / macOS).
+Now you can run `d2 mod` using `launch-game.cmd` (Windows) or `launch-game.sh` (Linux / macOS).
 
 
 ## License
