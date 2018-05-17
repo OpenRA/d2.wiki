@@ -18,7 +18,7 @@ Before run `d2 mod`, Download the Original Game and copy following files:
 Paste those files into `d2` directory. If this directory doesn't exist, create it:
  - `Documents/OpenRA/Content/d2` (Windows)
  - `~/Library/Application Support/OpenRA/Content/d2` (macOS)
- - `~/OpenRA/Content/d2` (Linux)
+ - `~/.openra/Content/d2` or `~/OpenRA/Content/d2` (Linux)
 
 The key scripts from [OpenRAModSDK](https://github.com/OpenRA/OpenRAModSDK) are:
 
@@ -45,6 +45,5 @@ Now you can run `d2 mod` using `launch-game.cmd` (Windows) or `launch-game.sh` (
 `d2 mod` is free software. It is made available to you under the terms of the GNU General Public License
 as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 For more information, see [COPYING](https://github.com/OpenRA/d2/blob/bleed/COPYING).
-
 
 
